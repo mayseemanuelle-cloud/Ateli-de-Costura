@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ateliê - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<div class="login-card">
+<header class="cabecalho">
+<div class="manequim"></div>
+<div class="logo">
+<h2>Ateliê ♡</h2>
+<p>Costura com carinho ♡</p>
+<span class="sublinhado"></span>
+</div>
+</header>
+<form class="formulario">
+<h1>Login</h1>
+<label for="email">E-mail ou usuário</label>
+<input
+type="text"
+id="email"
+placeholder="Digite seu e-mail ou usuário"
+required
+>
+<label for="senha">Senha</label>
+<div class="campo-senha">
+<input
+type="password"
+id="senha"
+
+placeholder="Digite sua senha"
+required
+>
+<button type="button" id="mostrarSenha">◉</button>
+</div>
+<button type="submit" class="botao-entrar">
+Entrar
+</button>
+<a href="cadastro.html" class="criar-conta">
+Criar conta
+</a>
+<div class="divisoria"></div>
+<p class="pergunta">Ainda não tem uma conta?</p>
+<a href="cadastro.html" class="cadastrar">
+Cadastrar-se
+</a>
+</form>
+</div>
+</main>
+<script>
+const senha = document.getElementById("senha");
+const mostrarSenha = document.getElementById("mostrarSenha");
+mostrarSenha.addEventListener("click", function() {
+if (senha.type === "password") {
+senha.type = "text";
+} else {
+senha.type = "password";
+}
+});
+</script>
+</body>
+</html>
