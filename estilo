@@ -1,0 +1,174 @@
+{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+font-family: Arial, sans-serif;
+
+color: #10233f;
+background: linear-gradient(135deg, #fffafd, #f8edf5);
+min-height: 100vh;
+}
+.container {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 40px;
+}
+.login-card {
+width: 540px;
+background: white;
+border: 2px solid #10233f;
+border-radius: 5px;
+overflow: hidden;
+}
+.cabecalho {
+height: 155px;
+background: #f7eaf1;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 25px;
+}
+.manequim {
+font-size: 75px;
+color: #10233f;
+}
+.logo {
+text-align: center;
+}
+.logo h2 {
+font-family: cursive;
+font-size: 45px;
+font-weight: normal;
+}
+.logo h2 span {
+color: #a66f98;
+}
+
+.logo p {
+font-size: 16px;
+margin-top: 5px;
+}
+.sublinhado {
+display: block;
+width: 110px;
+margin: 5px auto;
+border-bottom: 2px solid #10233f;
+border-radius: 50%;
+transform: rotate(-5deg);
+}
+.formulario {
+padding: 35px 30px;
+display: flex;
+flex-direction: column;
+}
+.formulario h1 {
+text-align: center;
+font-size: 30px;
+margin-bottom: 30px;
+}
+.formulario label {
+font-size: 16px;
+font-weight: bold;
+margin-bottom: 8px;
+}
+.formulario input {
+width: 100%;
+height: 48px;
+padding: 12px;
+border: 2px solid #c1c4ce;
+border-radius: 10px;
+font-size: 15px;
+outline: none;
+}
+.formulario input:focus {
+border-color: #a66f98;
+}
+.formulario input::placeholder {
+
+color: #9299a8;
+}
+.formulario label:not(:first-of-type) {
+margin-top: 22px;
+}
+.campo-senha {
+position: relative;
+}
+.campo-senha input {
+padding-right: 45px;
+}
+.campo-senha button {
+position: absolute;
+right: 10px;
+top: 50%;
+transform: translateY(-50%);
+border: none;
+background: none;
+color: #10233f;
+font-size: 20px;
+cursor: pointer;
+}
+.botao-entrar {
+height: 55px;
+margin-top: 25px;
+background: #a66f98;
+color: white;
+border: none;
+border-radius: 12px;
+font-size: 20px;
+font-weight: bold;
+cursor: pointer;
+}
+.botao-entrar:hover {
+background: #905a83;
+}
+.criar-conta,
+.cadastrar {
+color: #70416f;
+text-align: center;
+font-size: 16px;
+
+text-decoration: underline;
+margin-top: 25px;
+}
+.divisoria {
+height: 1px;
+background: #c5c5cf;
+margin-top: 35px;
+}
+.pergunta {
+text-align: center;
+margin-top: 20px;
+font-size: 15px;
+}
+.cadastrar {
+margin-top: 10px;
+}
+@media (max-width: 600px) {
+.container {
+padding: 20px 12px;
+}
+.login-card {
+width: 100%;
+}
+.cabecalho {
+gap: 12px;
+height: 130px;
+}
+.manequim {
+font-size: 55px;
+}
+.logo h2 {
+font-size: 35px;
+}
+.logo p {
+font-size: 12px;
+}
+.formulario {
+padding: 28px 20px;
+
+}
+}
